@@ -1,0 +1,29 @@
+NORMAL SORTING IN CPP
+
+vector<int> v={1,2,3,6,7,5,9};
+sort(v.begin(),v.end());
+
+REVERSE SORTING IN CPP
+
+sort(v.rbegin(),rend());
+
+SORTING IN ARRAY
+
+int n=7;
+int a[]={1,2,3,6,7,5,9};
+sort(a,a+n);
+
+SORTING IN STRING
+
+string s="komal"
+sort(s.begin(),s.end());
+
+COMPARISON FUNCTIONS
+
+bool compr(string a,string b){
+    if(a.size()!=b.size()) return a.size()<b.size();
+    return a<b;
+}
+
+sort(v.begin(),v.end(),comp)
+
