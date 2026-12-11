@@ -20,7 +20,7 @@ sort(s.begin(),s.end());
 
 COMPARISON FUNCTIONS
 
-bool compr(string a,string b){
+bool comp(string a,string b){
     if(a.size()!=b.size()) return a.size()<b.size();
     return a<b;
 }
